@@ -1,0 +1,25 @@
+{
+  "company_name": "Bluebell Advisory Ltd",
+  "prior_period_label": "2026-03",
+  "current_period_label": "2026-04",
+  "base_currency": "GBP",
+  "notes": "Annual pay rise across all staff. No other movement.",
+  "prior_run": [
+    {"employee_id": "B001", "name": "Ruth Allen", "department": "Advisory", "role": "Director", "gross_pay": 9200, "employer_ni": 1180, "employer_pension": 276, "income_tax": 2350, "employee_ni": 760, "net_pay": 6090},
+    {"employee_id": "B002", "name": "James Lee", "department": "Advisory", "role": "Manager", "gross_pay": 6500, "employer_ni": 770, "employer_pension": 195, "income_tax": 1300, "employee_ni": 480, "net_pay": 4720},
+    {"employee_id": "B003", "name": "Holly Tate", "department": "Advisory", "role": "Manager", "gross_pay": 6300, "employer_ni": 740, "employer_pension": 189, "income_tax": 1250, "employee_ni": 460, "net_pay": 4590},
+    {"employee_id": "B004", "name": "Daniel Page", "department": "Advisory", "role": "Senior", "gross_pay": 4800, "employer_ni": 550, "employer_pension": 144, "income_tax": 850, "employee_ni": 360, "net_pay": 3590},
+    {"employee_id": "B005", "name": "Emma Read", "department": "Advisory", "role": "Senior", "gross_pay": 4700, "employer_ni": 535, "employer_pension": 141, "income_tax": 830, "employee_ni": 355, "net_pay": 3515},
+    {"employee_id": "B010", "name": "Paul Hart", "department": "Operations", "role": "Office mgr", "gross_pay": 3800, "employer_ni": 400, "employer_pension": 114, "income_tax": 600, "employee_ni": 260, "net_pay": 2940},
+    {"employee_id": "B011", "name": "Joy Cole", "department": "Operations", "role": "Admin", "gross_pay": 2900, "employer_ni": 285, "employer_pension": 87, "income_tax": 410, "employee_ni": 185, "net_pay": 2470}
+  ],
+  "current_run": [
+    {"employee_id": "B001", "name": "Ruth Allen", "department": "Advisory", "role": "Director", "gross_pay": 9476, "employer_ni": 1215, "employer_pension": 284, "income_tax": 2420, "employee_ni": 783, "net_pay": 6273},
+    {"employee_id": "B002", "name": "James Lee", "department": "Advisory", "role": "Manager", "gross_pay": 6695, "employer_ni": 794, "employer_pension": 201, "income_tax": 1340, "employee_ni": 495, "net_pay": 4861},
+    {"employee_id": "B003", "name": "Holly Tate", "department": "Advisory", "role": "Manager", "gross_pay": 6489, "employer_ni": 762, "employer_pension": 195, "income_tax": 1287, "employee_ni": 474, "net_pay": 4728},
+    {"employee_id": "B004", "name": "Daniel Page", "department": "Advisory", "role": "Senior", "gross_pay": 4944, "employer_ni": 567, "employer_pension": 148, "income_tax": 875, "employee_ni": 371, "net_pay": 3698},
+    {"employee_id": "B005", "name": "Emma Read", "department": "Advisory", "role": "Senior", "gross_pay": 4841, "employer_ni": 551, "employer_pension": 145, "income_tax": 855, "employee_ni": 366, "net_pay": 3620},
+    {"employee_id": "B010", "name": "Paul Hart", "department": "Operations", "role": "Office mgr", "gross_pay": 3914, "employer_ni": 412, "employer_pension": 117, "income_tax": 620, "employee_ni": 268, "net_pay": 3028},
+    {"employee_id": "B011", "name": "Joy Cole", "department": "Operations", "role": "Admin", "gross_pay": 2987, "employer_ni": 294, "employer_pension": 90, "income_tax": 425, "employee_ni": 191, "net_pay": 2545}
+  ]
+}

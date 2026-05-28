@@ -1,0 +1,27 @@
+{
+  "company_name": "Holyrood Retail Ltd",
+  "prior_period_label": "2025-11",
+  "current_period_label": "2025-12",
+  "base_currency": "GBP",
+  "notes": "Q4 peak. Heavy overtime in retail and warehouse, no headcount changes.",
+  "prior_run": [
+    {"employee_id": "S001", "name": "Olivia Stone", "department": "Retail", "role": "Store mgr", "gross_pay": 4200, "overtime": 0, "employer_ni": 460, "employer_pension": 126, "income_tax": 720, "employee_ni": 300, "net_pay": 3180},
+    {"employee_id": "S002", "name": "Jack Morgan", "department": "Retail", "role": "Sales asst", "gross_pay": 2200, "overtime": 0, "employer_ni": 180, "employer_pension": 66, "income_tax": 280, "employee_ni": 130, "net_pay": 1790},
+    {"employee_id": "S003", "name": "Mia Powell", "department": "Retail", "role": "Sales asst", "gross_pay": 2200, "overtime": 0, "employer_ni": 180, "employer_pension": 66, "income_tax": 280, "employee_ni": 130, "net_pay": 1790},
+    {"employee_id": "S010", "name": "Lewis Brown", "department": "Warehouse", "role": "Picker", "gross_pay": 2400, "overtime": 200, "employer_ni": 220, "employer_pension": 72, "income_tax": 330, "employee_ni": 155, "net_pay": 1915},
+    {"employee_id": "S011", "name": "Nora Webb", "department": "Warehouse", "role": "Picker", "gross_pay": 2400, "overtime": 180, "employer_ni": 218, "employer_pension": 72, "income_tax": 325, "employee_ni": 152, "net_pay": 1903},
+    {"employee_id": "S012", "name": "Owen Davies", "department": "Warehouse", "role": "Driver", "gross_pay": 2800, "overtime": 240, "employer_ni": 275, "employer_pension": 84, "income_tax": 405, "employee_ni": 180, "net_pay": 2196},
+    {"employee_id": "S020", "name": "Helen Croft", "department": "HQ", "role": "Buyer", "gross_pay": 5100, "employer_ni": 580, "employer_pension": 153, "income_tax": 920, "employee_ni": 380, "net_pay": 3220},
+    {"employee_id": "S021", "name": "Sam Wells", "department": "HQ", "role": "Marketing", "gross_pay": 4400, "employer_ni": 490, "employer_pension": 132, "income_tax": 760, "employee_ni": 320, "net_pay": 3320}
+  ],
+  "current_run": [
+    {"employee_id": "S001", "name": "Olivia Stone", "department": "Retail", "role": "Store mgr", "gross_pay": 4200, "overtime": 380, "employer_ni": 510, "employer_pension": 126, "income_tax": 805, "employee_ni": 335, "net_pay": 3464},
+    {"employee_id": "S002", "name": "Jack Morgan", "department": "Retail", "role": "Sales asst", "gross_pay": 2200, "overtime": 450, "employer_ni": 235, "employer_pension": 66, "income_tax": 380, "employee_ni": 170, "net_pay": 2049},
+    {"employee_id": "S003", "name": "Mia Powell", "department": "Retail", "role": "Sales asst", "gross_pay": 2200, "overtime": 420, "employer_ni": 230, "employer_pension": 66, "income_tax": 375, "employee_ni": 167, "net_pay": 2030},
+    {"employee_id": "S010", "name": "Lewis Brown", "department": "Warehouse", "role": "Picker", "gross_pay": 2400, "overtime": 750, "employer_ni": 290, "employer_pension": 72, "income_tax": 440, "employee_ni": 200, "net_pay": 2278},
+    {"employee_id": "S011", "name": "Nora Webb", "department": "Warehouse", "role": "Picker", "gross_pay": 2400, "overtime": 720, "employer_ni": 285, "employer_pension": 72, "income_tax": 435, "employee_ni": 198, "net_pay": 2253},
+    {"employee_id": "S012", "name": "Owen Davies", "department": "Warehouse", "role": "Driver", "gross_pay": 2800, "overtime": 880, "employer_ni": 365, "employer_pension": 84, "income_tax": 535, "employee_ni": 240, "net_pay": 2625},
+    {"employee_id": "S020", "name": "Helen Croft", "department": "HQ", "role": "Buyer", "gross_pay": 5100, "employer_ni": 580, "employer_pension": 153, "income_tax": 920, "employee_ni": 380, "net_pay": 3220},
+    {"employee_id": "S021", "name": "Sam Wells", "department": "HQ", "role": "Marketing", "gross_pay": 4400, "employer_ni": 490, "employer_pension": 132, "income_tax": 760, "employee_ni": 320, "net_pay": 3320}
+  ]
+}

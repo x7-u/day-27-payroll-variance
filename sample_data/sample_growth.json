@@ -1,0 +1,29 @@
+{
+  "company_name": "Pinecrest Software Ltd",
+  "prior_period_label": "2026-03",
+  "current_period_label": "2026-04",
+  "base_currency": "GBP",
+  "notes": "Tech scale-up. Two new starters, mid-year pay reviews on three engineers.",
+  "prior_run": [
+    {"employee_id": "E001", "name": "Alice Wong", "department": "Engineering", "role": "Senior engineer", "gross_pay": 6500, "employer_ni": 770, "employer_pension": 195, "income_tax": 1300, "employee_ni": 480, "net_pay": 4720},
+    {"employee_id": "E002", "name": "Ben Carter", "department": "Engineering", "role": "Engineer", "gross_pay": 4800, "employer_ni": 550, "employer_pension": 144, "income_tax": 850, "employee_ni": 360, "net_pay": 3590},
+    {"employee_id": "E003", "name": "Cara Park", "department": "Engineering", "role": "Engineer", "gross_pay": 4600, "employer_ni": 520, "employer_pension": 138, "income_tax": 800, "employee_ni": 340, "net_pay": 3460},
+    {"employee_id": "E010", "name": "Dan Reed", "department": "Product", "role": "Product manager", "gross_pay": 5800, "employer_ni": 680, "employer_pension": 174, "income_tax": 1100, "employee_ni": 425, "net_pay": 4275},
+    {"employee_id": "E011", "name": "Eve Singh", "department": "Product", "role": "Designer", "gross_pay": 4200, "employer_ni": 460, "employer_pension": 126, "income_tax": 720, "employee_ni": 300, "net_pay": 3180},
+    {"employee_id": "E020", "name": "Frank Hall", "department": "Sales", "role": "AE", "gross_pay": 5500, "overtime": 0, "bonus": 1200, "employer_ni": 680, "employer_pension": 165, "income_tax": 1180, "employee_ni": 440, "net_pay": 3880},
+    {"employee_id": "E021", "name": "Gina Lim", "department": "Sales", "role": "AE", "gross_pay": 5200, "bonus": 800, "employer_ni": 620, "employer_pension": 156, "income_tax": 1050, "employee_ni": 400, "net_pay": 3750},
+    {"employee_id": "E030", "name": "Henry Patel", "department": "Operations", "role": "Ops lead", "gross_pay": 4900, "employer_ni": 560, "employer_pension": 147, "income_tax": 870, "employee_ni": 365, "net_pay": 3665}
+  ],
+  "current_run": [
+    {"employee_id": "E001", "name": "Alice Wong", "department": "Engineering", "role": "Senior engineer", "gross_pay": 6890, "employer_ni": 820, "employer_pension": 207, "income_tax": 1380, "employee_ni": 510, "net_pay": 5000},
+    {"employee_id": "E002", "name": "Ben Carter", "department": "Engineering", "role": "Engineer", "gross_pay": 5088, "employer_ni": 580, "employer_pension": 153, "income_tax": 905, "employee_ni": 380, "net_pay": 3803},
+    {"employee_id": "E003", "name": "Cara Park", "department": "Engineering", "role": "Engineer", "gross_pay": 4876, "employer_ni": 555, "employer_pension": 146, "income_tax": 855, "employee_ni": 362, "net_pay": 3659},
+    {"employee_id": "E004", "name": "Ian Knox", "department": "Engineering", "role": "Engineer", "gross_pay": 4500, "employer_ni": 500, "employer_pension": 135, "income_tax": 770, "employee_ni": 330, "net_pay": 3400},
+    {"employee_id": "E010", "name": "Dan Reed", "department": "Product", "role": "Product manager", "gross_pay": 5800, "employer_ni": 680, "employer_pension": 174, "income_tax": 1100, "employee_ni": 425, "net_pay": 4275},
+    {"employee_id": "E011", "name": "Eve Singh", "department": "Product", "role": "Designer", "gross_pay": 4200, "employer_ni": 460, "employer_pension": 126, "income_tax": 720, "employee_ni": 300, "net_pay": 3180},
+    {"employee_id": "E012", "name": "Jenny Cole", "department": "Product", "role": "Researcher", "gross_pay": 3900, "employer_ni": 420, "employer_pension": 117, "income_tax": 660, "employee_ni": 280, "net_pay": 2940},
+    {"employee_id": "E020", "name": "Frank Hall", "department": "Sales", "role": "AE", "gross_pay": 5500, "bonus": 2400, "employer_ni": 870, "employer_pension": 165, "income_tax": 1540, "employee_ni": 575, "net_pay": 5050},
+    {"employee_id": "E021", "name": "Gina Lim", "department": "Sales", "role": "AE", "gross_pay": 5200, "bonus": 800, "employer_ni": 620, "employer_pension": 156, "income_tax": 1050, "employee_ni": 400, "net_pay": 3750},
+    {"employee_id": "E030", "name": "Henry Patel", "department": "Operations", "role": "Ops lead", "gross_pay": 4900, "employer_ni": 560, "employer_pension": 147, "income_tax": 870, "employee_ni": 365, "net_pay": 3665}
+  ]
+}

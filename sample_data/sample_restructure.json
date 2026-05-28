@@ -1,0 +1,24 @@
+{
+  "company_name": "Westgate Logistics Ltd",
+  "prior_period_label": "2026-02",
+  "current_period_label": "2026-03",
+  "base_currency": "GBP",
+  "notes": "Restructuring. Three leavers in operations, role consolidation.",
+  "prior_run": [
+    {"employee_id": "W001", "name": "Tom Hayes", "department": "Operations", "role": "Ops manager", "gross_pay": 5400, "employer_ni": 620, "employer_pension": 162, "income_tax": 1010, "employee_ni": 405, "net_pay": 3985},
+    {"employee_id": "W002", "name": "Sarah Khan", "department": "Operations", "role": "Supervisor", "gross_pay": 3800, "employer_ni": 400, "employer_pension": 114, "income_tax": 600, "employee_ni": 260, "net_pay": 2940},
+    {"employee_id": "W003", "name": "Mike Owen", "department": "Operations", "role": "Supervisor", "gross_pay": 3700, "employer_ni": 385, "employer_pension": 111, "income_tax": 580, "employee_ni": 252, "net_pay": 2868},
+    {"employee_id": "W004", "name": "Linda Bell", "department": "Operations", "role": "Driver", "gross_pay": 2900, "overtime": 350, "employer_ni": 285, "employer_pension": 87, "income_tax": 410, "employee_ni": 185, "net_pay": 2470},
+    {"employee_id": "W005", "name": "Greg Marsh", "department": "Operations", "role": "Driver", "gross_pay": 2900, "overtime": 320, "employer_ni": 285, "employer_pension": 87, "income_tax": 410, "employee_ni": 185, "net_pay": 2470},
+    {"employee_id": "W010", "name": "Anna Doyle", "department": "Finance", "role": "Controller", "gross_pay": 5800, "employer_ni": 680, "employer_pension": 174, "income_tax": 1100, "employee_ni": 425, "net_pay": 4275},
+    {"employee_id": "W011", "name": "Peter Yu", "department": "Finance", "role": "Accountant", "gross_pay": 4200, "employer_ni": 460, "employer_pension": 126, "income_tax": 720, "employee_ni": 300, "net_pay": 3180},
+    {"employee_id": "W020", "name": "Kate Lim", "department": "Commercial", "role": "Sales manager", "gross_pay": 5500, "bonus": 600, "employer_ni": 700, "employer_pension": 165, "income_tax": 1180, "employee_ni": 440, "net_pay": 3880}
+  ],
+  "current_run": [
+    {"employee_id": "W001", "name": "Tom Hayes", "department": "Operations", "role": "Ops manager", "gross_pay": 5400, "employer_ni": 620, "employer_pension": 162, "income_tax": 1010, "employee_ni": 405, "net_pay": 3985},
+    {"employee_id": "W002", "name": "Sarah Khan", "department": "Operations", "role": "Supervisor", "gross_pay": 3800, "employer_ni": 400, "employer_pension": 114, "income_tax": 600, "employee_ni": 260, "net_pay": 2940},
+    {"employee_id": "W010", "name": "Anna Doyle", "department": "Finance", "role": "Controller", "gross_pay": 5800, "employer_ni": 680, "employer_pension": 174, "income_tax": 1100, "employee_ni": 425, "net_pay": 4275},
+    {"employee_id": "W011", "name": "Peter Yu", "department": "Finance", "role": "Accountant", "gross_pay": 4200, "employer_ni": 460, "employer_pension": 126, "income_tax": 720, "employee_ni": 300, "net_pay": 3180},
+    {"employee_id": "W020", "name": "Kate Lim", "department": "Commercial", "role": "Sales manager", "gross_pay": 5500, "bonus": 600, "employer_ni": 700, "employer_pension": 165, "income_tax": 1180, "employee_ni": 440, "net_pay": 3880}
+  ]
+}

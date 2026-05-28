@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roll. Payroll variance analyser</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="app-bar">
+  <div class="app-bar-inner">
+    <span class="brand">Roll<span class="accent">.</span>  Payroll variance analyser</span>
+    <span class="pill {% if env_key_ok %}live{% endif %}" id="status-pill">
+      {% if env_key_ok %}DeepSeek V4 live{% else %}Deterministic mode{% endif %}
+    </span>
+  </div>
+</header>
+
+<div class="shell">
+
+  <section class="hero">
+    <div class="eyebrow">PAYROLL  /  PERIOD-ON-PERIOD VARIANCE</div>
+    <h1 class="title">Roll<span class="dot">.</span></h1>
+    <p class="subtitle">Drop in two payroll runs (prior period and current period). The engine classifies every variance into starters, leavers, salary changes, overtime, bonus, NIC threshold effects and pension changes. DeepSeek V4 narrates the period story like a payroll manager writing the board commentary.</p>
+    <div class="meta-strip">
+      <span><span class="key">Classifications</span>  7 variance kinds</span>
+      <span><span class="key">Capacity</span>  Up to 1,000 employees per run</span>
+      <span><span class="key">URL</span>  127.0.0.1:1027</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>PAYROLL INPUTS</h2>
+      <span class="ref">ROLL-27 / VARIANCE</span>
+    </div>
+    <div class="samples">
+      <span class="label">SAMPLE</span>
+      {% for s in samples %}
+        <button class="chip" type="button" data-sample="{{ s.id }}" title="{{ s.label }}">{{ s.id|upper }}</button>
+      {% endfor %}
+    </div>
+
+    <form id="payroll-form" class="form-body">
+      <div class="metabar">
+        <div class="field">
+          <label for="f-company">Company name</label>
+          <input id="f-company" name="company_name" type="text" value="Acme Trading Ltd">
+        </div>
+        <div class="field">
+          <label for="f-prior">Prior period label</label>
+          <input id="f-prior" name="prior_period_label" type="text" value="2026-03">
+        </div>
+        <div class="field">
+          <label for="f-current">Current period label</label>
+          <input id="f-current" name="current_period_label" type="text" value="2026-04">
+        </div>
+        <div class="field">
+          <label for="f-currency">Currency</label>
+          <select id="f-currency" name="base_currency">
+            <option selected>GBP</option><option>USD</option><option>EUR</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="metabar">
+        <div class="field full">
+          <label>Payroll runs are loaded from a sample chip above. JSON paste support is in the API (POST /api/analyse).</label>
+        </div>
+      </div>
+
+      <div class="run-actions">
+        <button class="btn-primary" id="run-btn" type="submit">ANALYSE VARIANCE</button>
+        <label class="toggle"><input type="checkbox" id="f-skip-ai"> Skip AI narrative</label>
+        <span class="run-status" id="run-status" hidden></span>
+      </div>
+    </form>
+  </section>
+
+  <div id="result" hidden>
+    <div class="kpi-row" id="kpi-row"></div>
+
+    <div class="tabbar">
+      <div class="tab active" data-tab="narrative">Narrative</div>
+      <div class="tab" data-tab="variances">Variances</div>
+      <div class="tab" data-tab="departments">Departments</div>
+      <div class="tab" data-tab="charts">Charts</div>
+    </div>
+    <div class="tabpanel" id="tab-narrative"></div>
+    <div class="tabpanel" id="tab-variances" hidden></div>
+    <div class="tabpanel" id="tab-departments" hidden></div>
+    <div class="tabpanel" id="tab-charts" hidden>
+      <div class="charts-grid">
+        <div class="chart-card full">
+          <h3>Fig. I  /  Employer cost bridge</h3>
+          <img id="ch-bridge" alt="Bridge">
+        </div>
+        <div class="chart-card">
+          <h3>Fig. II  /  Department breakdown</h3>
+          <img id="ch-dept" alt="Department">
+        </div>
+        <div class="chart-card">
+          <h3>Fig. III  /  Variances by kind</h3>
+          <img id="ch-kinds" alt="Kinds">
+        </div>
+      </div>
+    </div>
+
+    <div class="exports">
+      <button class="dl-btn primary" id="dl-xlsx" type="button">XLSX workbook</button>
+      <button class="dl-btn" id="dl-variances" type="button">Variances CSV</button>
+      <button class="dl-btn" id="dl-departments" type="button">Departments CSV</button>
+      <button class="dl-btn" id="dl-narrative" type="button">Narrative CSV</button>
+    </div>
+  </div>
+
+  <div class="empty" id="empty">No variance run yet. Pick a sample chip above and press <b>ANALYSE VARIANCE</b>.</div>
+
+  <div class="foot">
+    <span>ROLL-27  /  PAYROLL VARIANCE ANALYSER  /  127.0.0.1:1027</span>
+    <span>REVIEW BY PAYROLL MANAGER BEFORE CIRCULATION</span>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
